@@ -3,7 +3,6 @@ title: "On the Perception Bottleneck of VLMs for Chart Understanding"
 collection: publications
 category: manuscripts
 permalink: /publication/perception-bottleneck
-permalink: /publication/perception-bottleneck
 excerpt: 'On the perception bottleneck of vision-language models for chart understanding.'
 date: 2025-04-01
 venue: 'arXiv'
